@@ -1,6 +1,14 @@
-# Synth Plinth Companion (Pimoroni Presto + ESP32 10×10 Grid)
+# Presto Jam (Pimoroni Presto + MIDIMuso picoMIDI V1.1)
 
-Complete software, hardware, wiring, and 3D-printable enclosure kit to turn a **Pimoroni Presto (no-stand)** into a studio centerpiece for an **80 × 80 cm MDF Synth Plinth** with opto-isolated DIN MIDI clock and a 10×10 WS2811 RGB LED tabletop.
+Complete software, hardware, wiring, and 3D-printable enclosure kit to turn a **Pimoroni Presto (no-stand)**, **DuPPa I2C Encoder V2.1**, and **MIDIMuso picoMIDI V1.1 (Pi Pico WH)** into a router-free generative MIDI song-starter and clock hub for hardware synths.
+
+## Render Mockups
+
+![All-in-One Synth Console Render](docs/renders/01-all-in-one-console.jpg)
+
+| Presto + Clear Frosted RGB Encoder Dock | Early Cockpit Wedge + LED Plinth Concept |
+| :---: | :---: |
+| ![Presto RGB Encoder Dock](docs/renders/02-presto-rgb-encoder-dock.jpg) | ![Cockpit Wedge Concept](docs/renders/03-cockpit-wedge-concept.jpg) |
 
 ## Architecture
 
