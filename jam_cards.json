@@ -1,0 +1,50 @@
+[
+  {
+    "title": "NEON MIDNIGHT",
+    "bpm": 120.0,
+    "key": "F minor",
+    "mode": 0,
+    "notes": [
+      ["NORD", "Warm EP + Soft Pad"],
+      ["KORG", "Detuned Saw Bass (LPF)"],
+      ["OSMO", "Glass Harp Arp  [MPE]"],
+      ["DLZ ", "Hall Rev 30%  |  Tape"]
+    ]
+  },
+  {
+    "title": "ANALOG DRIFT",
+    "bpm": 96.0,
+    "key": "D dorian",
+    "mode": 3,
+    "notes": [
+      ["NORD", "Rhodes Mk1 + Tremolo"],
+      ["KORG", "Sub Pulse  (Sync Off)"],
+      ["OSMO", "Bowed Cello Expressive"],
+      ["DLZ ", "Slap Delay  |  Warmth"]
+    ]
+  },
+  {
+    "title": "WAREHOUSE 128",
+    "bpm": 128.0,
+    "key": "A minor",
+    "mode": 1,
+    "notes": [
+      ["NORD", "Clavinet + Brass Stab"],
+      ["KORG", "Acid Pluck  (Res 70%)"],
+      ["OSMO", "Glide Lead  (Bend +12)"],
+      ["DLZ ", "Tight Comp  |  Sidech."]
+    ]
+  },
+  {
+    "title": "SOLAR WAVE",
+    "bpm": 110.0,
+    "key": "C major",
+    "mode": 2,
+    "notes": [
+      ["NORD", "Bright Piano + Shimmer"],
+      ["KORG", "Fifths Pad  (Chorus)"],
+      ["OSMO", "Bell Plucks  (Aftert.)"],
+      ["DLZ ", "Wide Stereo  |  Clean"]
+    ]
+  }
+]

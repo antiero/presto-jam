@@ -1,0 +1,10 @@
+# Credentials & local secrets (NEVER commit!)
+secrets.py
+picomidi_hub/secrets_example.py
+*.env
+
+# Firmware binaries & Python build artifacts
+*.uf2
+__pycache__/
+*.py[cod]
+.DS_Store
